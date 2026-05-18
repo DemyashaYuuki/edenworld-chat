@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EdenWorld — портал сервера</title>
+  <meta name="description" content="Портал EdenWorld: общий чат, друзья и личные сообщения игроков.">
+  <link rel="icon" href="assets/img/edenworld-logo.svg">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/img/edenworld-logo.svg" alt="EdenWorld"><span class="brand-copy"><span>EdenWorld</span><small>Мы за настоящую ванилу!</small></span></a>
+      <button class="btn soft mobile-toggle" id="mobileToggle"><i class="bi bi-list"></i></button>
+      <nav class="nav" id="mainNav"></nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="container hero">
+      <div>
+        <span class="kicker"><i class="bi bi-stars"></i> Портал игроков EdenWorld</span>
+        <h1>EdenWorld</h1>
+        <p class="lead">Единое место для общения игроков: общий чат сервера, друзья, личные сообщения и быстрые ссылки на важные разделы проекта.</p>
+        <div class="hero-actions" id="homeAuthCta"></div>
+      </div>
+      <aside class="hero-card">
+        <div class="server-widget">
+          <div class="server-title">
+            <img class="server-logo-big" src="assets/img/edenworld-logo.svg" alt="EdenWorld">
+            <div><strong>Настоящая ванила</strong><div class="muted"><span class="status-dot"></span> портал готов к общению</div></div>
+          </div>
+          <div class="ip-box">
+            <div><span class="muted">IP сервера</span><br><code>edenworld.gomc.fun</code></div>
+            <button class="copy-btn copy-ip" title="Скопировать"><i class="bi bi-copy"></i></button>
+          </div>
+          <div class="stat-grid">
+            <div class="stat"><strong>1</strong><small>общий чат EdenWorld</small></div>
+            <div class="stat"><strong>∞</strong><small>личных диалогов</small></div>
+            <div class="stat"><strong>24/7</strong><small>портал в сети</small></div>
+            <div class="stat"><strong>100%</strong><small>EdenWorld-стиль</small></div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="container section">
+      <div class="section-head"><div><h2>Что есть на портале</h2><p class="muted">Без лишнего мусора — только нужное для игроков.</p></div></div>
+      <div class="grid cards">
+        <article class="card glow"><div class="card-icon"><i class="bi bi-chat-square-heart"></i></div><h3>Общий чат</h3><p class="muted">Писать могут только зарегистрированные пользователи. Сообщения общие для всех игроков портала.</p></article>
+        <article class="card"><div class="card-icon"><i class="bi bi-person-plus"></i></div><h3>Друзья</h3><p class="muted">Отправляй заявки, принимай входящие и собирай список игроков, с которыми хочешь общаться.</p></article>
+        <article class="card"><div class="card-icon"><i class="bi bi-send-check"></i></div><h3>Личные сообщения</h3><p class="muted">Переписка открывается только после взаимного добавления в друзья.</p></article>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="section-head"><div><h2>Быстрые ссылки EdenWorld</h2><p class="muted">Переходы на основные страницы проекта.</p></div></div>
+      <div class="quick-links">
+        <a class="quick-link" href="https://edenworld.fun/" target="_blank" rel="noreferrer"><i class="bi bi-globe2"></i><span>Основной сайт</span></a>
+        <a class="quick-link" href="https://edenworld.fun/rules/" target="_blank" rel="noreferrer"><i class="bi bi-shield-check"></i><span>Правила</span></a>
+        <a class="quick-link" href="https://t.me/EdenWorldMC/" target="_blank" rel="noreferrer"><i class="bi bi-telegram"></i><span>Telegram</span></a>
+        <a class="quick-link" href="chat.html"><i class="bi bi-chat-dots"></i><span>Чат портала</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><span>© 2025–2026 EdenWorld. Фан-портал общения игроков.</span><div class="footer-links"><a href="https://edenworld.fun/" target="_blank" rel="noreferrer">edenworld.fun</a><a href="https://edenworld.gomc.fun/" target="_blank" rel="noreferrer">edenworld.gomc.fun</a></div></div></footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
